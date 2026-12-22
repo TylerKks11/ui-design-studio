@@ -1,11 +1,12 @@
 {
   "name": "ui-design-studio",
   "displayName": "UI/UX Design Studio",
-  "version": "1.4.0",
-  "description": "High-agency React + Motion + Tailwind UI bundle combining ui-ux-pro-max tokens & brand import, design-taste-frontend anti-slop architecture, Emil Kowalski's emil-design-eng & animate physics, Motion Primitives templates, DesignBookmark Motion widget catalog, Openverse UI audio SFX, and spatial Liquid Glass.",
+  "version": "3.0.0",
+  "description": "End-to-end UI engineering plugin combining spec-driven 3-agent Visual-First QA (design-architect, motion-engineer, qa-gatekeeper with Devil's Advocate gates), ui-ux-pro-max design systems, widget-first zero-clutter anti-slop rules, volumetric-scene-craft (2.5D/CSS-3D living backgrounds, generated textures, sculptural SVG typography, 3D chamfered controls, bespoke multi-layer icons via native image-generator), Emil Kowalski motion physics, Motion Primitives, DesignBookmark Motion, Openverse UI audio, and Liquid Glass.",
   "suggestedPrompts": [
+    "Спроектируй новый экран или интерфейс по циклу spec-driven-ui-motion (Critical-Gate с 3 субагентами и живым визуальным QA)",
+    "Собери объёмный 2.5D/3D интерфейс с кастомным фоном, скульптурным логотипом и виджетами вместо текста (volumetric-scene-craft)",
     "Спроектируй сайт или дашборд на React + Tailwind + Motion Primitives строго в 3 этапа (9/7/3)",
-    "Собери интерактивный виджет по правилам emil-design-eng и компонентам Motion Primitives без ИИ-слопа",
     "Сделай редизайн существующей страницы без изменения логики, форм и SEO-заголовков H1"
   ]
 }
